@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"import lark_oapi.api.drive.v1 as d; print\\([x for x in dir\\(d\\) if ''List'' in x or ''list'' in x]\\)\")",
+      "Bash(git init:*)"
+    ]
+  }
+}
